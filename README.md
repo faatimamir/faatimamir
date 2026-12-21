@@ -92,7 +92,10 @@ I’m interested in contributing to Python libraries, developer tools, and pract
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=faatimamir&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faatimamir&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+
+**Primary language:** ![Python](https://img.shields.io/badge/Python-Primary-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Also use:** TypeScript · JavaScript · SQL
 
 <img width="70%" src="https://streak-stats.demolab.com?user=faatimamir&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
