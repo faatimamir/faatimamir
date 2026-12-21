@@ -1,93 +1,113 @@
 <div align="center">
 
-# Hi, I'm Fatima Mir 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:312e81,100:0f766e&height=210&section=header&text=Fatima%20Mir&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20LLM%20Systems%20%7C%20Backend%20Engineering&descAlignY=60&descSize=17" width="100%" alt="Fatima Mir — AI Engineer" />
 
-### AI Engineer · Generative AI · RAG Systems · AI Agents
-
-I build AI-powered applications and backend systems, with a focus on retrieval-augmented generation, agentic workflows, and production LLM applications.
-
-[Portfolio](https://fatima-portfolio-gamma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/faatimamir/) · [Website](https://www.aiattorney.com.pk/)
+<a href="https://fatima-portfolio-gamma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/faatimamir/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/faatimamir"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
----
+## Building AI systems that work beyond the demo
 
-## About me
+I'm an AI Engineer focused on **LLM applications, retrieval systems, AI agents, and backend engineering**. I work across the full application lifecycle: designing retrieval pipelines, integrating models and tools, building APIs, and deploying services.
 
-- AI Engineer at **FireFly Tech Solutions**
-- Building and maintaining LLM-powered products, RAG pipelines, and AI agents.
-- Interested in reliable retrieval, evaluation, search quality, and production AI systems.
-- Open-source contributor working on Python libraries, tests, and performance improvements.
+Currently at **FireFly Tech Solutions**, building production AI products and domain-specific applications.
 
-## Tech stack
+- **Core focus:** RAG, agentic workflows, hybrid search, reranking, and evidence-grounded generation.
+- **Engineering:** Python services, REST APIs, asynchronous processing, databases, and Docker-based deployments.
+- **Open source:** Contributing fixes, tests, and improvements to Python projects.
 
-**Languages**
+## What I work with
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<div align="center">
 
-**AI and LLM engineering**
+<img src="https://skillicons.dev/icons?i=python,ts,js,fastapi,flask,nodejs,postgres,mysql,redis,docker,git,linux,pytorch,tensorflow,opencv&perline=8" alt="Technical skills" />
+
+</div>
+
+**LLM and retrieval stack**
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=flat-square)
 ![FAISS](https://img.shields.io/badge/FAISS-00599C?style=flat-square)
 ![Pinecone](https://img.shields.io/badge/Pinecone-00A98F?style=flat-square)
+![Chroma](https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-**Backend and infrastructure**
+## Selected projects
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Machine learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-## Selected work
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### [AI Attorney](https://www.aiattorney.com.pk/)
-A legal AI platform focused on Pakistani law, with legal research and document-drafting workflows.
+
+**Legal research and drafting for Pakistani law**
+
+An AI-powered legal platform with research and document-drafting workflows. Work includes retrieval over legal material, hybrid search, reranking, and citation-grounded responses.
+
+**Focus:** RAG · Legal NLP · Elasticsearch · Hybrid retrieval
+
+[Explore AI Attorney →](https://www.aiattorney.com.pk/)
+
+</td>
+<td width="50%" valign="top">
 
 ### [SiteScan Pro](https://www.sitescanpro.org/)
-A website auditing and analysis product.
 
-### [My portfolio](https://fatima-portfolio-gamma.vercel.app/)
-More about my work, projects, and experience.
+**Website auditing and analysis**
 
-## Open-source contributions
+A web product for analyzing websites and surfacing actionable audit findings.
 
-- [Pydantic — PR #14607](https://github.com/pydantic/pydantic/pull/14607): regression fix for `to_snake()` digit-to-lowercase boundary handling. The pull request is currently open.
+**Focus:** AI-assisted analysis · Web applications · Backend integration
+
+[Explore SiteScan Pro →](https://www.sitescanpro.org/)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### More about my work
+
+[**Open my portfolio →**](https://fatima-portfolio-gamma.vercel.app/)
+
+</div>
+
+## Open source
+
+### [Pydantic — PR #14607](https://github.com/pydantic/pydantic/pull/14607)
+
+Fixed a digit-to-lowercase boundary case in the to_snake() alias generator and added a regression test. The pull request is open.
+
+I’m interested in contributing to Python libraries, developer tools, and practical AI infrastructure.
 
 ## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=faatimamir&show_icons=true&hide_border=true&rank_icon=github" alt="Fatima's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faatimamir&layout=compact&hide_border=true" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=faatimamir&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faatimamir&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=faatimamir&hide_border=true" alt="GitHub contribution streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=faatimamir&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
 </div>
 
-## Connect
+## Let's connect
 
-- LinkedIn: [faatimamir](https://www.linkedin.com/in/faatimamir/)
-- Portfolio: [fatima-portfolio-gamma.vercel.app](https://fatima-portfolio-gamma.vercel.app/)
-- AI Attorney: [aiattorney.com.pk](https://www.aiattorney.com.pk/)
-
----
+I'm open to conversations about **AI engineering, LLM applications, RAG systems, and open-source collaboration**.
 
 <div align="center">
-  <i>Building practical AI systems, one iteration at a time.</i>
+
+<a href="https://fatima-portfolio-gamma.vercel.app/">Portfolio</a> ·
+<a href="https://www.linkedin.com/in/faatimamir/">LinkedIn</a> ·
+<a href="https://github.com/faatimamir">GitHub</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,55:312e81,100:111827&height=100&section=footer" width="100%" alt="" />
+
 </div>
