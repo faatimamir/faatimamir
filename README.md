@@ -2,56 +2,72 @@
 
 <img src="assets/profile-banner.svg" width="100%" alt="Fatima Mir — AI Engineer building retrieval, agent, and backend systems" />
 
-<a href="https://fatima-portfolio-gamma.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/faatimamir/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/faatimamir"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=5EEAD4&center=true&vCenter=true&width=700&lines=Building+production+LLM+systems;RAG+%7C+Hybrid+Search+%7C+Reranking;AI+Agents+%7C+Python+Backend+%7C+APIs;Turning+complex+workflows+into+useful+products" alt="Animated role and skills text" />
+
+<a href="https://fatima-portfolio-gamma.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/faatimamir/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/faatimamir"><img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
-## I build AI systems people can rely on.
+---
 
-I'm an AI Engineer at **FireFly Tech Solutions**, working on LLM applications and backend systems. My work covers the path from a user's question to a useful result: retrieval, ranking, model orchestration, APIs, and deployment.
+## About
 
-I care about the parts that make an AI feature dependable: **relevant context, traceable answers, predictable workflows, and solid backend engineering.**
+I'm an AI Engineer at **FireFly Tech Solutions**, working on LLM applications and backend systems. I build across the full path from a user's question to a useful result: retrieval, ranking, model orchestration, APIs, and deployment.
 
-## What I work on
+My focus is on **reliable AI workflows** — relevant context, traceable answers, predictable tool use, and backend services that can support real users.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/FOCUS-LLM%20SYSTEMS-0f766e?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CORE-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/BUILD-APIs%20%26%20BACKENDS-7c3aed?style=for-the-badge" />
+<img src="https://img.shields.io/badge/INTEREST-OPEN%20SOURCE-238636?style=for-the-badge" />
+
+</div>
+
+## What I build
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="33%" align="center" valign="top">
 
-### 🔎 Retrieval & RAG
+<img src="https://img.icons8.com/fluency/96/search--v1.png" width="54" alt="Search icon" />
 
-- Hybrid and semantic search
-- BM25 and vector retrieval
-- Reranking and query routing
-- Source-grounded answers
+### Retrieval systems
 
-</td>
-<td width="33%" valign="top">
-
-### 🤖 LLM applications
-
-- Agentic workflows
-- Tool and function calling
-- Domain-specific assistants
-- Document understanding
+Hybrid search · BM25 · Vector search · Reranking · Query routing · Citation handling
 
 </td>
-<td width="33%" valign="top">
+<td width="33%" align="center" valign="top">
 
-### ⚙️ Backend & delivery
+<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="54" alt="AI icon" />
 
-- Python APIs and services
-- Async jobs and streaming
-- SQL, Redis, and search
-- Docker and deployment
+### LLM applications
+
+RAG · Agentic workflows · Tool calling · Document understanding · Domain assistants
+
+</td>
+<td width="33%" align="center" valign="top">
+
+<img src="https://img.icons8.com/fluency/96/server.png" width="54" alt="Server icon" />
+
+### Backend engineering
+
+FastAPI · Flask · Node.js · Async processing · SQL · Redis · Docker
 
 </td>
 </tr>
 </table>
 
-## Selected work
+## Selected projects
+
+<div align="center">
+
+<img src="assets/project-showcase.svg" width="100%" alt="Illustrated overview of AI Attorney's legal retrieval pipeline and SiteScan Pro's website audit workflow" />
+
+</div>
 
 <table>
 <tr>
@@ -110,7 +126,7 @@ A document-question-answering workflow for uploaded PDFs, documents, and text fi
 </tr>
 </table>
 
-## Tools I use
+## Technology stack
 
 <div align="center">
 
@@ -118,31 +134,38 @@ A document-question-answering workflow for uploaded PDFs, documents, and text fi
 
 </div>
 
-**LLMs & orchestration** — OpenAI API · Gemini · LangChain · LangGraph · Hugging Face
+<div align="center">
 
-**Retrieval & search** — Elasticsearch · FAISS · Pinecone · Chroma · BM25 · Hybrid search · Cross-encoder reranking
+| LLMs & orchestration | Retrieval & search | Backend & infrastructure |
+|:--|:--|:--|
+| OpenAI API · Gemini | Elasticsearch · FAISS | Python · FastAPI · Flask |
+| LangChain · LangGraph | Pinecone · Chroma · BM25 | Node.js · TypeScript |
+| Hugging Face · Tool calling | Hybrid search · Reranking | PostgreSQL · MySQL · Redis · Celery · Docker |
 
-**Backend & infrastructure** — Python · FastAPI · Flask · Node.js · TypeScript · PostgreSQL · MySQL · Redis · Celery · Docker
+</div>
 
-## Open-source work
+## Open-source contributions
 
 I contribute focused fixes, tests, and documentation to projects maintained by other developers.
 
-| Status | Project | Contribution |
-|---|---|---|
-| <img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" alt="Merged" /> | [Complydoc #323](https://github.com/complydoc/complydoc/pull/323) | Offline agent-tool guard example and documentation |
-| <img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" alt="Merged" /> | [Awesome Agent Workflows #26](https://github.com/Richicinschi/awesome-agent-workflows/pull/26) | Gemini CLI documentation update |
-| <img src="https://img.shields.io/badge/OPEN-8957E5?style=flat-square" alt="Open" /> | [BOOTH #86](https://github.com/Vedantgitbot/booth/pull/86) | Evidence comparator with support, contradiction, and neutral scores |
-| <img src="https://img.shields.io/badge/OPEN-8957E5?style=flat-square" alt="Open" /> | [Elasticsearch #171214](https://github.com/elastic/elasticsearch/pull/171214) | Safer test-helper mutation behavior |
+<table>
+<tr><th align="left">Status</th><th align="left">Project</th><th align="left">Contribution</th></tr>
+<tr><td><img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" alt="Merged" /></td><td><a href="https://github.com/complydoc/complydoc/pull/323">Complydoc #323</a></td><td>Offline agent-tool guard example and documentation</td></tr>
+<tr><td><img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" alt="Merged" /></td><td><a href="https://github.com/Richicinschi/awesome-agent-workflows/pull/26">Awesome Agent Workflows #26</a></td><td>Gemini CLI documentation update</td></tr>
+<tr><td><img src="https://img.shields.io/badge/OPEN-8957E5?style=flat-square" alt="Open" /></td><td><a href="https://github.com/Vedantgitbot/booth/pull/86">BOOTH #86</a></td><td>Evidence comparator with support, contradiction, and neutral scores</td></tr>
+<tr><td><img src="https://img.shields.io/badge/OPEN-8957E5?style=flat-square" alt="Open" /></td><td><a href="https://github.com/elastic/elasticsearch/pull/171214">Elasticsearch #171214</a></td><td>Safer test-helper mutation behavior</td></tr>
+</table>
 
-*These are upstream contributions, not projects I independently maintain.*
+<sub>These are upstream contributions, not projects I independently maintain.</sub>
 
 ## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=faatimamir&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faatimamir&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used programming languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=faatimamir&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=5EEAD4&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faatimamir&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=5EEAD4&text_color=C9D1D9&langs_count=6" alt="Most used programming languages" />
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=faatimamir&bg_color=0D1117&color=C9D1D9&line=2DD4BF&point=A78BFA&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
@@ -150,10 +173,14 @@ I contribute focused fixes, tests, and documentation to projects maintained by o
 
 <div align="center">
 
+### Let's build something useful.
+
 **Open to remote AI engineering roles and open-source collaboration.**
 
 <a href="https://fatima-portfolio-gamma.vercel.app/">Portfolio</a> ·
 <a href="https://www.linkedin.com/in/faatimamir/">LinkedIn</a> ·
 <a href="https://github.com/faatimamir">GitHub</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,55:312e81,100:111827&height=110&section=footer" width="100%" alt="" />
 
 </div>
