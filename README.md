@@ -1,138 +1,159 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:312e81,100:0f766e&height=210&section=header&text=Fatima%20Mir&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20LLM%20Systems%20%7C%20Backend%20Engineering&descAlignY=60&descSize=17" width="100%" alt="Fatima Mir — AI Engineer" />
+<img src="assets/profile-banner.svg" width="100%" alt="Fatima Mir — AI Engineer building retrieval, agent, and backend systems" />
 
-<a href="https://fatima-portfolio-gamma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/faatimamir/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/faatimamir"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-
-</div>
-
-## Building AI systems that work beyond the demo
-
-I'm an AI Engineer focused on **LLM applications, retrieval systems, AI agents, and backend engineering**. I work across the application lifecycle: designing retrieval pipelines, integrating models and tools, building APIs, and deploying and maintaining services.
-
-Currently at **FireFly Tech Solutions**, working on production AI products and domain-specific applications.
-
-- **AI systems:** RAG, agentic workflows, hybrid search, reranking, and evidence-grounded generation.
-- **Backend engineering:** Python services, REST APIs, asynchronous processing, databases, and Docker-based deployments.
-- **Open source:** Contributing code, tests, and documentation to Python and AI infrastructure projects.
-
-## Technical stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,fastapi,flask,nodejs,postgres,mysql,redis,docker,git,linux,pytorch,tensorflow,opencv&perline=8" alt="Technical skills" />
+<a href="https://fatima-portfolio-gamma.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/faatimamir/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/faatimamir"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 </div>
 
-**LLM and retrieval:** OpenAI APIs · Gemini · LangChain · LangGraph · FAISS · Pinecone · Chroma · Elasticsearch · BM25 · Hybrid search · Reranking · Hugging Face
+## I build AI systems people can rely on.
 
-**Backend and infrastructure:** Python · FastAPI · Flask · Node.js · TypeScript · PostgreSQL · MySQL · Redis · Celery · Docker · Linux
+I'm an AI Engineer at **FireFly Tech Solutions**, working on LLM applications and backend systems. My work covers the path from a user's question to a useful result: retrieval, ranking, model orchestration, APIs, and deployment.
 
-## Selected work
+I care about the parts that make an AI feature dependable: **relevant context, traceable answers, predictable workflows, and solid backend engineering.**
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/faatimamir/faatimamir/master/assets/ai-attorney-architecture.svg" width="100%" alt="AI Attorney conceptual architecture: query routing, lexical and semantic retrieval, fusion and reranking, and grounded answers with citations" />
-
-<sub>AI Attorney — high-level retrieval and answer-generation flow</sub>
-
-</div>
+## What I work on
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [AI Attorney](https://www.aiattorney.com.pk/)
+### 🔎 Retrieval & RAG
 
-**Legal research and drafting for Pakistani law**
-
-A legal AI platform with research and document-drafting workflows. My engineering work includes retrieval pipelines, hybrid search, reranking, and source-grounded responses with citations.
-
-**Focus:** RAG · Legal NLP · Elasticsearch · Hybrid retrieval · Citation handling
-
-[Read the technical case study →](https://github.com/faatimamir/faatimamir/blob/master/AI-ATTORNEY-CASE-STUDY.md)
-
-[Visit the application →](https://www.aiattorney.com.pk/)
+- Hybrid and semantic search
+- BM25 and vector retrieval
+- Reranking and query routing
+- Source-grounded answers
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [SiteScan Pro](https://www.sitescanpro.org/)
+### 🤖 LLM applications
 
-**Website auditing and analysis**
-
-A web product for analyzing websites and surfacing audit findings.
-
-**Focus:** Web applications · AI-assisted analysis · Backend integration
-
-[Explore SiteScan Pro →](https://www.sitescanpro.org/)
+- Agentic workflows
+- Tool and function calling
+- Domain-specific assistants
+- Document understanding
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [MCP server and client](https://github.com/faatimamir/mcp-server-and-client)
+### ⚙️ Backend & delivery
 
-A project exploring the Model Context Protocol through server and client implementation.
-
-**Focus:** MCP · Python · Tool integration
-
-</td>
-<td width="50%" valign="top">
-
-### [RAG implementation](https://github.com/faatimamir/RAG-implemenation-upload-pdf-doc-txt-files)
-
-A document-question-answering project for uploaded PDF and text files.
-
-**Focus:** RAG · Document ingestion · LLM applications
+- Python APIs and services
+- Async jobs and streaming
+- SQL, Redis, and search
+- Docker and deployment
 
 </td>
 </tr>
 </table>
 
-[More projects and details in my portfolio →](https://fatima-portfolio-gamma.vercel.app/)
+## Selected work
 
-## Open-source contributions
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Merged
+### ⚖️ [AI Attorney](https://www.aiattorney.com.pk/)
 
-- [Complydoc — PR #323](https://github.com/complydoc/complydoc/pull/323): Added an offline agent-tool guard example and documentation for safer document ingestion workflows.
-- [Awesome Agent Workflows — PR #26](https://github.com/Richicinschi/awesome-agent-workflows/pull/26): Updated Gemini CLI documentation, including current approval-mode guidance and workflow references.
+**Legal research and drafting for Pakistani law**
 
-### Open pull requests
+A legal AI platform with research and document-drafting workflows. My engineering work includes hybrid retrieval, reranking, and source-grounded responses with citations.
 
-- [BOOTH — PR #86](https://github.com/Vedantgitbot/booth/pull/86): Added a richer evidence comparator with separate support, contradiction, and neutral scores, plus tests for thresholds and invalid scores.
-- [Elasticsearch — PR #171214](https://github.com/elastic/elasticsearch/pull/171214): Proposed a safer test helper design by removing an unsafe default mutation implementation.
+**RAG** · **Legal NLP** · **Elasticsearch** · **Hybrid search**
 
-I contribute to upstream repositories through focused changes, tests, and documentation. The linked pull requests are contributions to their respective projects, not projects I independently own.
+[Technical case study ↗](https://github.com/faatimamir/faatimamir/blob/master/AI-ATTORNEY-CASE-STUDY.md)
+
+[Open application ↗](https://www.aiattorney.com.pk/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧭 [SiteScan Pro](https://www.sitescanpro.org/)
+
+**Website auditing and analysis**
+
+A web product for analyzing websites and surfacing audit findings through AI-assisted workflows.
+
+**Web application** · **AI-assisted analysis** · **Backend**
+
+[Explore SiteScan Pro ↗](https://www.sitescanpro.org/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔌 [MCP server and client](https://github.com/faatimamir/mcp-server-and-client)
+
+An implementation project exploring the Model Context Protocol, including server/client interaction and tool integration.
+
+**MCP** · **Python** · **Tool integration**
+
+[View repository ↗](https://github.com/faatimamir/mcp-server-and-client)
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 [Document RAG implementation](https://github.com/faatimamir/RAG-implemenation-upload-pdf-doc-txt-files)
+
+A document-question-answering workflow for uploaded PDFs, documents, and text files.
+
+**RAG** · **Document ingestion** · **LLM applications**
+
+[View repository ↗](https://github.com/faatimamir/RAG-implemenation-upload-pdf-doc-txt-files)
+
+</td>
+</tr>
+</table>
+
+## Tools I use
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,fastapi,flask,nodejs,postgres,mysql,redis,docker,git,linux,pytorch,tensorflow,opencv&perline=8" alt="Python, TypeScript, JavaScript, FastAPI, Flask, Node.js, PostgreSQL, MySQL, Redis, Docker, Git, Linux, PyTorch, TensorFlow, and OpenCV" />
+
+</div>
+
+**LLMs & orchestration** — OpenAI API · Gemini · LangChain · LangGraph · Hugging Face
+
+**Retrieval & search** — Elasticsearch · FAISS · Pinecone · Chroma · BM25 · Hybrid search · Cross-encoder reranking
+
+**Backend & infrastructure** — Python · FastAPI · Flask · Node.js · TypeScript · PostgreSQL · MySQL · Redis · Celery · Docker
+
+## Open-source work
+
+I contribute focused fixes, tests, and documentation to projects maintained by other developers.
+
+| Status | Project | Contribution |
+|---|---|---|
+| <img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" alt="Merged" /> | [Complydoc #323](https://github.com/complydoc/complydoc/pull/323) | Offline agent-tool guard example and documentation |
+| <img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" alt="Merged" /> | [Awesome Agent Workflows #26](https://github.com/Richicinschi/awesome-agent-workflows/pull/26) | Gemini CLI documentation update |
+| <img src="https://img.shields.io/badge/OPEN-8957E5?style=flat-square" alt="Open" /> | [BOOTH #86](https://github.com/Vedantgitbot/booth/pull/86) | Evidence comparator with support, contradiction, and neutral scores |
+| <img src="https://img.shields.io/badge/OPEN-8957E5?style=flat-square" alt="Open" /> | [Elasticsearch #171214](https://github.com/elastic/elasticsearch/pull/171214) | Safer test-helper mutation behavior |
+
+*These are upstream contributions, not projects I independently maintain.*
 
 ## GitHub activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=faatimamir&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-
-**Primary language:** Python
-
-**Also use:** TypeScript · JavaScript · SQL
-
-<img width="70%" src="https://streak-stats.demolab.com?user=faatimamir&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=faatimamir&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faatimamir&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used programming languages" />
 
 </div>
 
-## Let's connect
-
-I'm open to conversations about **AI engineering, LLM applications, RAG systems, backend engineering, and open-source collaboration**.
+---
 
 <div align="center">
+
+**Open to remote AI engineering roles and open-source collaboration.**
 
 <a href="https://fatima-portfolio-gamma.vercel.app/">Portfolio</a> ·
 <a href="https://www.linkedin.com/in/faatimamir/">LinkedIn</a> ·
 <a href="https://github.com/faatimamir">GitHub</a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,55:312e81,100:111827&height=100&section=footer" width="100%" alt="" />
 
 </div>
