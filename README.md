@@ -14,6 +14,7 @@ fatima = {
         "LLM-powered products",
         "agent and tool workflows",
         "Python / TypeScript backends",
+        "automation tools and workflow integrations",
     ],
     "currently_interested_in": [
         "search quality",
