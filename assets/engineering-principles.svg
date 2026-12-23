@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="240" viewBox="0 0 1400 240" role="img" aria-labelledby="t d">
+<title id="t">Engineering principles</title><desc id="d">Three principles: relevance through retrieval and ranking, traceability through source-aware answers, and reliability through backend engineering and evaluation.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#10192b"/><stop offset=".5" stop-color="#17152c"/><stop offset="1" stop-color="#0c242d"/></linearGradient>
+ <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+ <linearGradient id="c2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8b4fe"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+ <linearGradient id="c3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+ <style>.sans{font-family:Inter,Segoe UI,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.head{font-size:17px;font-weight:700;fill:#f8fafc}.body{font-size:12px;fill:#bdc8db}.tiny{font-size:9px;letter-spacing:1.6px;fill:#91a0b8}</style>
+</defs>
+<rect width="1400" height="240" rx="20" fill="url(#bg)"/>
+<text x="32" y="36" class="mono tiny">THE WAY I APPROACH AI SYSTEMS</text>
+<!-- relevance -->
+<g transform="translate(32 58)">
+ <rect width="426" height="150" rx="15" fill="#111f30" stroke="#286d69"/>
+ <circle cx="54" cy="56" r="25" fill="#103d3a" stroke="#2dd4bf"/>
+ <circle cx="50" cy="52" r="9" fill="none" stroke="#99f6e4" stroke-width="2"/><path d="m57 59 8 8" stroke="#99f6e4" stroke-width="2.5" stroke-linecap="round"/>
+ <path d="M91 45h48M91 56h35M91 67h42" stroke="#5eead4" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+ <text x="28" y="105" class="sans head">01 / Relevance</text>
+ <text x="28" y="128" class="sans body">Retrieve broadly. Rank carefully.</text>
+ <text x="28" y="143" class="mono tiny">HYBRID SEARCH · RERANKING</text>
+</g>
+<!-- traceability -->
+<g transform="translate(487 58)">
+ <rect width="426" height="150" rx="15" fill="#19172f" stroke="#604b91"/>
+ <circle cx="54" cy="56" r="25" fill="#2b1e48" stroke="#a78bfa"/>
+ <path d="M43 43h17l7 7v22H43zM60 43v8h7M48 57h14M48 63h14" stroke="#ddd6fe" stroke-width="1.7" fill="none"/>
+ <path d="M91 43h48M91 54h37M91 65h43" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+ <text x="28" y="105" class="sans head">02 / Traceability</text>
+ <text x="28" y="128" class="sans body">Keep evidence connected to answers.</text>
+ <text x="28" y="143" class="mono tiny">SOURCES · CITATIONS · CONTEXT</text>
+</g>
+<!-- reliability -->
+<g transform="translate(942 58)">
+ <rect width="426" height="150" rx="15" fill="#20202d" stroke="#8b6a38"/>
+ <circle cx="54" cy="56" r="25" fill="#3b2c1c" stroke="#fbbf24"/>
+ <path d="M54 37l16 7v13c0 12-9 18-16 21-7-3-16-9-16-21V44z" fill="none" stroke="#fde68a" stroke-width="1.8"/>
+ <path d="m46 56 6 6 11-13" fill="none" stroke="#fde68a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M91 43h48M91 54h37M91 65h43" stroke="#fcd34d" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+ <text x="28" y="105" class="sans head">03 / Reliability</text>
+ <text x="28" y="128" class="sans body">Build the backend around the workflow.</text>
+ <text x="28" y="143" class="mono tiny">APIS · ASYNC TASKS · DEPLOYMENT</text>
+</g>
+</svg>
