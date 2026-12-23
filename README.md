@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Fatima Mir — AI Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/faatimamir/faatimamir/master/assets/profile-banner.svg" alt="Fatima Mir — AI Engineer" width="100%" />
 </p>
 
 <p align="center">
