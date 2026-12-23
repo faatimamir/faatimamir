@@ -85,7 +85,7 @@ A question-answering workflow for uploaded PDFs, documents, and text files, buil
 | **Retrieval & ranking** | Elasticsearch · BM25 · FAISS · Pinecone · Chroma · Hybrid search · Cross-encoder reranking |
 | **Backend & data** | Python · FastAPI · Flask · Node.js · TypeScript · PostgreSQL · MySQL · Redis · Celery |
 | **ML & computer vision** | PyTorch · TensorFlow · Keras · scikit-learn · OpenCV · Ultralytics YOLOv5 · MediaPipe · Hugging Face |
-| **Infrastructure** | Docker · Linux · Git · CI workflows · API integrations |
+| **Infrastructure** | Docker · Linux · Git · service maintenance · API integrations |
 
 ## 04 / Open-source trail
 
@@ -102,7 +102,7 @@ I contribute targeted fixes, tests, and documentation to projects maintained by 
 
 ## 05 / Earlier applied ML work
 
-My final-year project focused on **Arabic sign-language recognition**, using computer vision and deep learning with OpenCV, MediaPipe, TensorFlow/Keras, CNNs, and Django. It gave me practical experience with image pipelines, model training, and turning an ML model into an application.
+My final-year project focused on **sign-language recognition**, using computer vision and deep learning with OpenCV, MediaPipe, TensorFlow/Keras, CNNs, and Django. It gave me practical experience with image pipelines, model training, and turning an ML model into an application.
 
 ---
 
@@ -114,7 +114,7 @@ My final-year project focused on **Arabic sign-language recognition**, using com
 &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/faatimamir/"><b>Connect on LinkedIn</b></a>
 &nbsp;·&nbsp;
-<a href="mailto:"><b>GitHub</b></a>
+<a href="https://github.com/faatimamir"><b>GitHub</b></a>
 
 <sub>Build carefully. Ground the answer. Ship the product.</sub>
 
