@@ -31,7 +31,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&bg_color=F5F5F0&title_color=55776F&text_color=46545A&icon_color=55776F
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&bg_color=F5F5F0&title_color=55776F&text_color=46545A&icon_color=55776F
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -40,44 +40,8 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&bg_color=F5F5F0&title_color=55776F&text_color=46545A
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=jupyter%20notebook,purebasic&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=F5F5F0&title_color=55776F&text_color=46545A
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Generate Elastic Lens repository card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=faatimamir&repo=elasticsearch_visualizer&show_owner=true&hide_border=true&bg_color=F5F5F0&title_color=55776F&text_color=46545A&icon_color=55776F
-          path: profile/pin-elastic-lens.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Generate MCP repository card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=faatimamir&repo=mcp-server-and-client&show_owner=true&hide_border=true&bg_color=F5F5F0&title_color=55776F&text_color=46545A&icon_color=55776F
-          path: profile/pin-mcp.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Generate RAG repository card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=faatimamir&repo=RAG-implemenation-upload-pdf-doc-txt-files&show_owner=true&hide_border=true&bg_color=F5F5F0&title_color=55776F&text_color=46545A&icon_color=55776F
-          path: profile/pin-rag.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
-      - name: Generate sign language repository card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=faatimamir&repo=ASL_detection&show_owner=true&hide_border=true&bg_color=F5F5F0&title_color=55776F&text_color=46545A&icon_color=55776F
-          path: profile/pin-sign-language.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
@@ -87,7 +51,7 @@ jobs:
           options: user=${{ github.repository_owner }}&hide_border=true&background=F5F5F0&ring=55776F&fire=55776F&currStreakLabel=55776F&sideLabels=46545A&currStreakNum=202A2E&sideNums=202A2E&dates=68756F
           path: profile/streak.svg
 
-      - name: Refresh rotating note and recent activity
+      - name: Refresh note, activity feed, and project cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/update_profile_activity.py
