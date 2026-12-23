@@ -1,73 +1,34 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Fatima Mir — AI Engineer building retrieval, agent, and backend systems" />
+<img src="assets/profile-banner.svg" width="100%" alt="Fatima Mir — AI Engineer building useful, evidence-aware AI products" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=5EEAD4&center=true&vCenter=true&width=700&lines=Building+production+LLM+systems;RAG+%7C+Hybrid+Search+%7C+Reranking;AI+Agents+%7C+Python+Backend+%7C+APIs;Turning+complex+workflows+into+useful+products" alt="Animated role and skills text" />
+<p>
+  <a href="https://fatima-portfolio-gamma.vercel.app/"><b>Portfolio ↗</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/faatimamir/"><b>LinkedIn ↗</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/faatimamir"><b>GitHub ↗</b></a>
+</p>
 
-<a href="https://fatima-portfolio-gamma.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/faatimamir/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/faatimamir"><img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<sub>AI Engineer at FireFly Tech Solutions · Python · LLM systems · Retrieval · Backend engineering</sub>
 
 </div>
 
 ---
 
-## About
+## 01 / The work
 
-I'm an AI Engineer at **FireFly Tech Solutions**, working on LLM applications and backend systems. I build across the full path from a user's question to a useful result: retrieval, ranking, model orchestration, APIs, and deployment.
+I build AI applications from the retrieval layer through to the product experience. My work sits where **LLMs, search systems, agent workflows, and backend engineering** meet.
 
-My focus is on **reliable AI workflows** — relevant context, traceable answers, predictable tool use, and backend services that can support real users.
+I care about what happens between a user asking a question and the system returning something useful: how context is found, how results are ranked, how tools are used, how sources are preserved, and how the whole workflow runs in production.
 
-<div align="center">
+<img src="assets/engineering-principles.svg" width="100%" alt="Three engineering principles: relevance, traceability, and reliability" />
 
-<img src="https://img.shields.io/badge/FOCUS-LLM%20SYSTEMS-0f766e?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CORE-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/BUILD-APIs%20%26%20BACKENDS-7c3aed?style=for-the-badge" />
-<img src="https://img.shields.io/badge/INTEREST-OPEN%20SOURCE-238636?style=for-the-badge" />
+## 02 / Selected work
 
-</div>
+These projects cover the kinds of systems I work on, from a domain-specific AI product to smaller engineering implementations.
 
-## What I build
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-<img src="https://img.icons8.com/fluency/96/search--v1.png" width="54" alt="Search icon" />
-
-### Retrieval systems
-
-Hybrid search · BM25 · Vector search · Reranking · Query routing · Citation handling
-
-</td>
-<td width="33%" align="center" valign="top">
-
-<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="54" alt="AI icon" />
-
-### LLM applications
-
-RAG · Agentic workflows · Tool calling · Document understanding · Domain assistants
-
-</td>
-<td width="33%" align="center" valign="top">
-
-<img src="https://img.icons8.com/fluency/96/server.png" width="54" alt="Server icon" />
-
-### Backend engineering
-
-FastAPI · Flask · Node.js · Async processing · SQL · Redis · Docker
-
-</td>
-</tr>
-</table>
-
-## Selected projects
-
-<div align="center">
-
-<img src="assets/project-showcase.svg" width="100%" alt="Illustrated overview of AI Attorney's legal retrieval pipeline and SiteScan Pro's website audit workflow" />
-
-</div>
+<img src="assets/project-atlas.svg" width="100%" alt="Illustrated project overview: AI Attorney, SiteScan Pro, MCP server and client, and Document RAG" />
 
 <table>
 <tr>
@@ -75,28 +36,22 @@ FastAPI · Flask · Node.js · Async processing · SQL · Redis · Docker
 
 ### ⚖️ [AI Attorney](https://www.aiattorney.com.pk/)
 
-**Legal research and drafting for Pakistani law**
+**Legal research and drafting for Pakistani law.**
 
-A legal AI platform with research and document-drafting workflows. My engineering work includes hybrid retrieval, reranking, and source-grounded responses with citations.
+My production engineering work includes hybrid retrieval, query routing, reranking, source-grounded generation, and citation handling.
 
-**RAG** · **Legal NLP** · **Elasticsearch** · **Hybrid search**
-
-[Technical case study ↗](https://github.com/faatimamir/faatimamir/blob/master/AI-ATTORNEY-CASE-STUDY.md)
-
-[Open application ↗](https://www.aiattorney.com.pk/)
+[Read the technical case study](https://github.com/faatimamir/faatimamir/blob/master/AI-ATTORNEY-CASE-STUDY.md) · [Open product](https://www.aiattorney.com.pk/)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧭 [SiteScan Pro](https://www.sitescanpro.org/)
 
-**Website auditing and analysis**
+**Website auditing and analysis.**
 
-A web product for analyzing websites and surfacing audit findings through AI-assisted workflows.
+A web product focused on website analysis and surfacing audit findings through AI-assisted workflows.
 
-**Web application** · **AI-assisted analysis** · **Backend**
-
-[Explore SiteScan Pro ↗](https://www.sitescanpro.org/)
+[Explore SiteScan Pro](https://www.sitescanpro.org/)
 
 </td>
 </tr>
@@ -105,82 +60,62 @@ A web product for analyzing websites and surfacing audit findings through AI-ass
 
 ### 🔌 [MCP server and client](https://github.com/faatimamir/mcp-server-and-client)
 
-An implementation project exploring the Model Context Protocol, including server/client interaction and tool integration.
+A Python implementation exploring Model Context Protocol server/client interaction and tool integration.
 
-**MCP** · **Python** · **Tool integration**
-
-[View repository ↗](https://github.com/faatimamir/mcp-server-and-client)
+[View repository](https://github.com/faatimamir/mcp-server-and-client)
 
 </td>
 <td width="50%" valign="top">
 
 ### 📄 [Document RAG implementation](https://github.com/faatimamir/RAG-implemenation-upload-pdf-doc-txt-files)
 
-A document-question-answering workflow for uploaded PDFs, documents, and text files.
+A question-answering workflow for uploaded PDFs, documents, and text files, built around document ingestion and retrieval.
 
-**RAG** · **Document ingestion** · **LLM applications**
-
-[View repository ↗](https://github.com/faatimamir/RAG-implemenation-upload-pdf-doc-txt-files)
+[View repository](https://github.com/faatimamir/RAG-implemenation-upload-pdf-doc-txt-files)
 
 </td>
 </tr>
 </table>
 
-## Technology stack
+## 03 / Engineering toolkit
 
-<div align="center">
+| Area | Tools and methods |
+|:--|:--|
+| **LLMs & orchestration** | OpenAI API · Gemini · LangChain · LangGraph · Tool / function calling |
+| **Retrieval & ranking** | Elasticsearch · BM25 · FAISS · Pinecone · Chroma · Hybrid search · Cross-encoder reranking |
+| **Backend & data** | Python · FastAPI · Flask · Node.js · TypeScript · PostgreSQL · MySQL · Redis · Celery |
+| **ML & computer vision** | PyTorch · TensorFlow · Keras · scikit-learn · OpenCV · Ultralytics YOLOv5 · MediaPipe · Hugging Face |
+| **Infrastructure** | Docker · Linux · Git · CI workflows · API integrations |
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,fastapi,flask,nodejs,postgres,mysql,redis,docker,git,linux,pytorch,tensorflow,opencv&perline=8" alt="Python, TypeScript, JavaScript, FastAPI, Flask, Node.js, PostgreSQL, MySQL, Redis, Docker, Git, Linux, PyTorch, TensorFlow, and OpenCV" />
+## 04 / Open-source trail
 
-</div>
+I contribute targeted fixes, tests, and documentation to projects maintained by other developers.
 
-<div align="center">
+| Project | What I contributed | Status |
+|:--|:--|:--:|
+| [Complydoc #323](https://github.com/complydoc/complydoc/pull/323) | Offline agent-tool guard example and documentation | Merged |
+| [Awesome Agent Workflows #26](https://github.com/Richicinschi/awesome-agent-workflows/pull/26) | Gemini CLI documentation | Merged |
+| [BOOTH #86](https://github.com/Vedantgitbot/booth/pull/86) | Evidence comparator with support, contradiction, and neutral scores | Open |
+| [Elasticsearch #171214](https://github.com/elastic/elasticsearch/pull/171214) | Safer test-helper mutation behavior | Open |
 
-| LLMs & orchestration | Retrieval & search | Backend & infrastructure |
-|:--|:--|:--|
-| OpenAI API · Gemini | Elasticsearch · FAISS | Python · FastAPI · Flask |
-| LangChain · LangGraph | Pinecone · Chroma · BM25 | Node.js · TypeScript |
-| Hugging Face · Tool calling | Hybrid search · Reranking | PostgreSQL · MySQL · Redis · Celery · Docker |
+<sub>These are upstream contributions, not repositories I maintain.</sub>
 
-</div>
+## 05 / Earlier applied ML work
 
-## Open-source contributions
-
-I contribute focused fixes, tests, and documentation to projects maintained by other developers.
-
-<table>
-<tr><th align="left">Status</th><th align="left">Project</th><th align="left">Contribution</th></tr>
-<tr><td><img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" alt="Merged" /></td><td><a href="https://github.com/complydoc/complydoc/pull/323">Complydoc #323</a></td><td>Offline agent-tool guard example and documentation</td></tr>
-<tr><td><img src="https://img.shields.io/badge/MERGED-238636?style=flat-square" alt="Merged" /></td><td><a href="https://github.com/Richicinschi/awesome-agent-workflows/pull/26">Awesome Agent Workflows #26</a></td><td>Gemini CLI documentation update</td></tr>
-<tr><td><img src="https://img.shields.io/badge/OPEN-8957E5?style=flat-square" alt="Open" /></td><td><a href="https://github.com/Vedantgitbot/booth/pull/86">BOOTH #86</a></td><td>Evidence comparator with support, contradiction, and neutral scores</td></tr>
-<tr><td><img src="https://img.shields.io/badge/OPEN-8957E5?style=flat-square" alt="Open" /></td><td><a href="https://github.com/elastic/elasticsearch/pull/171214">Elasticsearch #171214</a></td><td>Safer test-helper mutation behavior</td></tr>
-</table>
-
-<sub>These are upstream contributions, not projects I independently maintain.</sub>
-
-## GitHub activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=faatimamir&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=5EEAD4&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faatimamir&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=5EEAD4&text_color=C9D1D9&langs_count=6" alt="Most used programming languages" />
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=faatimamir&bg_color=0D1117&color=C9D1D9&line=2DD4BF&point=A78BFA&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-
-</div>
+My final-year project focused on **Arabic sign-language recognition**, using computer vision and deep learning with OpenCV, MediaPipe, TensorFlow/Keras, CNNs, and Django. It gave me practical experience with image pipelines, model training, and turning an ML model into an application.
 
 ---
 
 <div align="center">
 
-### Let's build something useful.
+### Have a problem that needs retrieval, agents, or a dependable AI backend?
 
-**Open to remote AI engineering roles and open-source collaboration.**
+<a href="https://fatima-portfolio-gamma.vercel.app/"><b>Portfolio</b></a>
+&nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/faatimamir/"><b>Connect on LinkedIn</b></a>
+&nbsp;·&nbsp;
+<a href="mailto:"><b>GitHub</b></a>
 
-<a href="https://fatima-portfolio-gamma.vercel.app/">Portfolio</a> ·
-<a href="https://www.linkedin.com/in/faatimamir/">LinkedIn</a> ·
-<a href="https://github.com/faatimamir">GitHub</a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,55:312e81,100:111827&height=110&section=footer" width="100%" alt="" />
+<sub>Build carefully. Ground the answer. Ship the product.</sub>
 
 </div>
