@@ -1,3 +1,10 @@
+<div align="center">
+  <p><sub><b>PROFILE.PY</b> &nbsp; / &nbsp; 001</sub></p>
+  <h1>Fatima Mir</h1>
+  <p><strong>AI Engineer</strong> &nbsp;·&nbsp; FireFly Tech Solutions &nbsp;·&nbsp; Islamabad, Pakistan</p>
+  <p>Building retrieval systems, LLM products, and reliable AI backends.</p>
+</div>
+
 ```python
 fatima = {
     "role": "AI Engineer",
