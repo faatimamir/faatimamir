@@ -10,15 +10,15 @@
 
 ## Building AI systems that work beyond the demo
 
-I'm an AI Engineer focused on **LLM applications, retrieval systems, AI agents, and backend engineering**. I work across the full application lifecycle: designing retrieval pipelines, integrating models and tools, building APIs, and deploying services.
+I'm an AI Engineer focused on **LLM applications, retrieval systems, AI agents, and backend engineering**. I work across the application lifecycle: designing retrieval pipelines, integrating models and tools, building APIs, and deploying and maintaining services.
 
-Currently at **FireFly Tech Solutions**, building production AI products and domain-specific applications.
+Currently at **FireFly Tech Solutions**, working on production AI products and domain-specific applications.
 
-- **Core focus:** RAG, agentic workflows, hybrid search, reranking, and evidence-grounded generation.
-- **Engineering:** Python services, REST APIs, asynchronous processing, databases, and Docker-based deployments.
-- **Open source:** Contributing fixes, tests, and improvements to Python projects.
+- **AI systems:** RAG, agentic workflows, hybrid search, reranking, and evidence-grounded generation.
+- **Backend engineering:** Python services, REST APIs, asynchronous processing, databases, and Docker-based deployments.
+- **Open source:** Contributing code, tests, and documentation to Python and AI infrastructure projects.
 
-## What I work with
+## Technical stack
 
 <div align="center">
 
@@ -26,19 +26,11 @@ Currently at **FireFly Tech Solutions**, building production AI products and dom
 
 </div>
 
-**LLM and retrieval stack**
+**LLM and retrieval:** OpenAI APIs · Gemini · LangChain · LangGraph · FAISS · Pinecone · Chroma · Elasticsearch · BM25 · Hybrid search · Reranking · Hugging Face
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-00599C?style=flat-square)
-![Pinecone](https://img.shields.io/badge/Pinecone-00A98F?style=flat-square)
-![Chroma](https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+**Backend and infrastructure:** Python · FastAPI · Flask · Node.js · TypeScript · PostgreSQL · MySQL · Redis · Celery · Docker · Linux
 
-## Selected projects
+## Selected work
 
 <table>
 <tr>
@@ -48,11 +40,13 @@ Currently at **FireFly Tech Solutions**, building production AI products and dom
 
 **Legal research and drafting for Pakistani law**
 
-An AI-powered legal platform with research and document-drafting workflows. Work includes retrieval over legal material, hybrid search, reranking, and citation-grounded responses.
+A legal AI platform with research and document-drafting workflows. My engineering work includes retrieval pipelines, hybrid search, reranking, and source-grounded responses with citations.
 
-**Focus:** RAG · Legal NLP · Elasticsearch · Hybrid retrieval
+**Focus:** RAG · Legal NLP · Elasticsearch · Hybrid retrieval · Citation handling
 
-[Explore AI Attorney →](https://www.aiattorney.com.pk/)
+[Read the technical case study →](https://github.com/faatimamir/faatimamir/blob/master/AI-ATTORNEY-CASE-STUDY.md)
+
+[Visit the application →](https://www.aiattorney.com.pk/)
 
 </td>
 <td width="50%" valign="top">
@@ -61,31 +55,51 @@ An AI-powered legal platform with research and document-drafting workflows. Work
 
 **Website auditing and analysis**
 
-A web product for analyzing websites and surfacing actionable audit findings.
+A web product for analyzing websites and surfacing audit findings.
 
-**Focus:** AI-assisted analysis · Web applications · Backend integration
+**Focus:** Web applications · AI-assisted analysis · Backend integration
 
 [Explore SiteScan Pro →](https://www.sitescanpro.org/)
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [MCP server and client](https://github.com/faatimamir/mcp-server-and-client)
+
+A project exploring the Model Context Protocol through server and client implementation.
+
+**Focus:** MCP · Python · Tool integration
+
+</td>
+<td width="50%" valign="top">
+
+### [RAG implementation](https://github.com/faatimamir/RAG-implemenation-upload-pdf-doc-txt-files)
+
+A document-question-answering project for uploaded PDF and text files.
+
+**Focus:** RAG · Document ingestion · LLM applications
+
+</td>
+</tr>
 </table>
 
-<div align="center">
+[More projects and details in my portfolio →](https://fatima-portfolio-gamma.vercel.app/)
 
-### More about my work
+## Open-source contributions
 
-[**Open my portfolio →**](https://fatima-portfolio-gamma.vercel.app/)
+### Merged
 
-</div>
+- [Complydoc — PR #323](https://github.com/complydoc/complydoc/pull/323): Added an offline agent-tool guard example and documentation for safer document ingestion workflows.
+- [Awesome Agent Workflows — PR #26](https://github.com/Richicinschi/awesome-agent-workflows/pull/26): Updated Gemini CLI documentation, including current approval-mode guidance and workflow references.
 
-## Open source
+### Open pull requests
 
-### [Pydantic — PR #14607](https://github.com/pydantic/pydantic/pull/14607)
+- [BOOTH — PR #86](https://github.com/Vedantgitbot/booth/pull/86): Added a richer evidence comparator with separate support, contradiction, and neutral scores, plus tests for thresholds and invalid scores.
+- [Elasticsearch — PR #171214](https://github.com/elastic/elasticsearch/pull/171214): Proposed a safer test helper design by removing an unsafe default mutation implementation.
 
-Fixed a digit-to-lowercase boundary case in the to_snake() alias generator and added a regression test. The pull request is open.
-
-I’m interested in contributing to Python libraries, developer tools, and practical AI infrastructure.
+I contribute to upstream repositories through focused changes, tests, and documentation. The linked pull requests are contributions to their respective projects, not projects I independently own.
 
 ## GitHub activity
 
@@ -93,7 +107,7 @@ I’m interested in contributing to Python libraries, developer tools, and pract
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=faatimamir&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
 
-**Primary language:** ![Python](https://img.shields.io/badge/Python-Primary-3776AB?style=flat-square&logo=python&logoColor=white)
+**Primary language:** Python
 
 **Also use:** TypeScript · JavaScript · SQL
 
@@ -103,7 +117,7 @@ I’m interested in contributing to Python libraries, developer tools, and pract
 
 ## Let's connect
 
-I'm open to conversations about **AI engineering, LLM applications, RAG systems, and open-source collaboration**.
+I'm open to conversations about **AI engineering, LLM applications, RAG systems, backend engineering, and open-source collaboration**.
 
 <div align="center">
 
