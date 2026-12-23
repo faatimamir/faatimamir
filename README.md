@@ -3,14 +3,29 @@
 </p>
 
 <p align="center">
+  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=55776F&center=true&vCenter=true&width=760&height=45&lines=Building+retrieval-first+AI+systems;RAG+%C2%B7+hybrid+search+%C2%B7+reranking;Making+LLM+answers+traceable;Python+backends+%C2%B7+agentic+workflows">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=55776F&center=true&vCenter=true&width=760&height=45&lines=Building+retrieval-first+AI+systems;RAG+%C2%B7+hybrid+search+%C2%B7+reranking;Making+LLM+answers+traceable;Python+backends+%C2%B7+agentic+workflows" alt="Rotating description of my AI engineering work" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://fatima-portfolio-gamma.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-55776F?style=flat-square&labelColor=202A2E" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/faatimamir/"><img src="https://img.shields.io/badge/LINKEDIN-55776F?style=flat-square&labelColor=202A2E" alt="LinkedIn" /></a>
   <a href="https://github.com/faatimamir"><img src="https://img.shields.io/badge/GITHUB-55776F?style=flat-square&labelColor=202A2E" alt="GitHub" /></a>
+  <img src="https://img.shields.io/github/followers/faatimamir?style=flat-square&label=followers&color=55776F&labelColor=202A2E" alt="GitHub followers" />
+  <img src="https://custom-icon-badges.demolab.com/github/stars/faatimamir?style=flat-square&label=repo%20stars&color=55776F&labelColor=202A2E&logo=star" alt="GitHub repository stars" />
+  <img src="https://komarev.com/ghpvc/?username=faatimamir&style=flat-square&color=55776F&label=profile%20views" alt="Profile views" />
 </p>
 
 I work on the part between a prompt and a useful answer: finding the right context, ranking it, deciding what the model should see, and building reliable backends around that workflow.
 
 > **Focus:** retrieval quality · answer traceability · reliable AI systems
+
+## Engineering note of the day
+
+<!-- ENGINEERING_NOTE:START -->
+> “The answer should carry a path back to its evidence.”
+<!-- ENGINEERING_NOTE:END -->
 
 ---
 
@@ -70,6 +85,19 @@ Hands-on MCP server and client using the official TypeScript SDK — exploring h
 
 ---
 
+## Selected repositories
+
+<p align="center">
+  <a href="https://github.com/faatimamir/elasticsearch_visualizer"><img src="./profile/pin-elastic-lens.svg" width="48%" alt="Elastic Lens repository card" /></a>
+  <a href="https://github.com/faatimamir/mcp-server-and-client"><img src="./profile/pin-mcp.svg" width="48%" alt="MCP server and client repository card" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/faatimamir/RAG-implemenation-upload-pdf-doc-txt-files"><img src="./profile/pin-rag.svg" width="48%" alt="RAG implementation repository card" /></a>
+  <a href="https://github.com/faatimamir/ASL_detection"><img src="./profile/pin-sign-language.svg" width="48%" alt="Sign language recognition repository card" /></a>
+</p>
+
+---
+
 ## Open source (outside my own repositories)
 
 | Project | Change | Status |
@@ -95,6 +123,24 @@ FastAPI · Flask · Node.js · TypeScript · PostgreSQL · MySQL · Redis · Cel
 
 **ML / computer vision**  
 PyTorch · TensorFlow · scikit-learn · OpenCV · MediaPipe · Hugging Face
+
+---
+
+## GitHub activity
+
+<p align="center">
+  <img src="./profile/stats.svg" width="49%" alt="GitHub statistics" />
+  <img src="./profile/streak.svg" width="49%" alt="GitHub contribution streak" />
+</p>
+<p align="center">
+  <img src="./profile/top-langs.svg" width="58%" alt="Most used languages" />
+</p>
+
+### Recent activity
+
+<!--START_SECTION:activity-->
+- Activity feed refreshes daily from public GitHub events.
+<!--END_SECTION:activity-->
 
 ---
 
