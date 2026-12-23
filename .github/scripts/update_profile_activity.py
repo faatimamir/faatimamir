@@ -30,6 +30,7 @@ PROJECTS = [
         "title": "Elastic Lens",
         "category": "01 / SEARCH & RETRIEVAL",
         "summary": "A FastAPI browser tool for inspecting Elasticsearch indices, mappings and documents.",
+        "language": "Python",
         "path": "profile/pin-elastic-lens.svg",
     },
     {
@@ -37,6 +38,7 @@ PROJECTS = [
         "title": "MCP server & client",
         "category": "02 / TOOL INTEGRATION",
         "summary": "A TypeScript MCP server and client built with the official SDK and Zod schemas.",
+        "language": "TypeScript",
         "path": "profile/pin-mcp.svg",
     },
     {
@@ -44,6 +46,7 @@ PROJECTS = [
         "title": "Document RAG",
         "category": "03 / RETRIEVAL-AUGMENTED GENERATION",
         "summary": "A document question-answering workflow for uploaded PDFs, Word files and text.",
+        "language": "Python",
         "path": "profile/pin-rag.svg",
     },
     {
@@ -51,6 +54,7 @@ PROJECTS = [
         "title": "Sign language recognition",
         "category": "04 / COMPUTER VISION",
         "summary": "A computer-vision project for recognizing American Sign Language gestures.",
+        "language": "Python",
         "path": "profile/pin-sign-language.svg",
     },
 ]
@@ -101,7 +105,7 @@ def generate_project_card(project: dict) -> None:
         metadata = github_get(api_url)
         stars = int(metadata.get("stargazers_count") or 0)
         forks = int(metadata.get("forks_count") or 0)
-        language = metadata.get("language") or "Source"
+        language = metadata.get("language") or project.get("language") or "Source"
     except (HTTPError, URLError, TimeoutError, ValueError, RuntimeError) as error:
         print(f"Could not fetch metadata for {project['repo']}: {error}")
         stars, forks, language = 0, 0, "Source"
