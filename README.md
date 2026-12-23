@@ -59,9 +59,9 @@ Workflow includes intent-based routing, hybrid (lexical + semantic) retrieval, r
 Product work around crawling sites, examining pages, and presenting audit findings. Included here as shipped product work rather than an open-source codebase.
 
 ### 03 — Elastic Lens
-**Open source** · Flask + Elasticsearch · [Repository](https://github.com/faatimamir/elasticsearch_visualizer)
+**Open source** · FastAPI + Elasticsearch · [Repository](https://github.com/faatimamir/elasticsearch_visualizer)
 
-A focused interface for exploring an Elasticsearch instance: discover indices and fields, search across them, paginate documents, and edit/delete JSON. System indices are hidden by default.
+A FastAPI-backed browser tool for exploring Elasticsearch: discover indices and mappings, search and paginate documents, and manage JSON records through a typed API. System indices are hidden by default.
 
 ### 04 — MCP server & client
 **TypeScript** · Model Context Protocol · [Repository](https://github.com/faatimamir/mcp-server-and-client)
