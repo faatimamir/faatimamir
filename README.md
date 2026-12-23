@@ -24,7 +24,7 @@ I work on the part between a prompt and a useful answer: finding the right conte
 ## Engineering note of the day
 
 <!-- ENGINEERING_NOTE:START -->
-> “The answer should carry a path back to its evidence.”
+> “Measure where the system fails, not only how often it succeeds.”
 <!-- ENGINEERING_NOTE:END -->
 
 ---
@@ -139,7 +139,12 @@ PyTorch · TensorFlow · scikit-learn · OpenCV · MediaPipe · Hugging Face
 ### Recent activity
 
 <!--START_SECTION:activity-->
-- Activity feed refreshes daily from public GitHub events.
+- Commented on [#61](https://github.com/Vedantgitbot/booth/issues/61) in [Vedantgitbot/booth](https://github.com/Vedantgitbot/booth)
+- Pushed 1 commit to [faatimamir/pydantic](https://github.com/faatimamir/pydantic)
+- Pushed 1 commit to [faatimamir/elasticsearch](https://github.com/faatimamir/elasticsearch)
+- Commented on [#27](https://github.com/Richicinschi/awesome-agent-workflows/issues/27) in [Richicinschi/awesome-agent-workflows](https://github.com/Richicinschi/awesome-agent-workflows)
+- Commented on [#145](https://github.com/aieng-abdullah/production-rag-assistant/issues/145) in [aieng-abdullah/production-rag-assistant](https://github.com/aieng-abdullah/production-rag-assistant)
+- Commented on [#316](https://github.com/complydoc/complydoc/issues/316) in [complydoc/complydoc](https://github.com/complydoc/complydoc)
 <!--END_SECTION:activity-->
 
 ---
