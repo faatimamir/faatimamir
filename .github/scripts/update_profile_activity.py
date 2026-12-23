@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Refresh the rotating engineering note and recent public GitHub activity."""
+"""Refresh the daily engineering note, public activity, and project cards."""
 
 from datetime import datetime, timezone
+from html import escape
 import json
 import os
 import re
+import textwrap
+from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
@@ -21,10 +24,59 @@ ENGINEERING_NOTES = [
     "Production AI needs visible failure paths.",
 ]
 
+PROJECTS = [
+    {
+        "repo": "elasticsearch_visualizer",
+        "title": "Elastic Lens",
+        "category": "01 / SEARCH & RETRIEVAL",
+        "summary": "A FastAPI browser tool for inspecting Elasticsearch indices, mappings and documents.",
+        "path": "profile/pin-elastic-lens.svg",
+    },
+    {
+        "repo": "mcp-server-and-client",
+        "title": "MCP server & client",
+        "category": "02 / TOOL INTEGRATION",
+        "summary": "A TypeScript MCP server and client built with the official SDK and Zod schemas.",
+        "path": "profile/pin-mcp.svg",
+    },
+    {
+        "repo": "RAG-implemenation-upload-pdf-doc-txt-files",
+        "title": "Document RAG",
+        "category": "03 / RETRIEVAL-AUGMENTED GENERATION",
+        "summary": "A document question-answering workflow for uploaded PDFs, Word files and text.",
+        "path": "profile/pin-rag.svg",
+    },
+    {
+        "repo": "ASL_detection",
+        "title": "Sign language recognition",
+        "category": "04 / COMPUTER VISION",
+        "summary": "A computer-vision project for recognizing American Sign Language gestures.",
+        "path": "profile/pin-sign-language.svg",
+    },
+]
+
 NOTE_START = "<!-- ENGINEERING_NOTE:START -->"
 NOTE_END = "<!-- ENGINEERING_NOTE:END -->"
 ACTIVITY_START = "<!--START_SECTION:activity-->"
 ACTIVITY_END = "<!--END_SECTION:activity-->"
+
+
+def github_get(url: str) -> dict | list:
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        raise RuntimeError("GITHUB_TOKEN is not available")
+
+    request = Request(
+        url,
+        headers={
+            "Accept": "application/vnd.github+json",
+            "Authorization": f"Bearer {token}",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": "profile-readme-refresh",
+        },
+    )
+    with urlopen(request, timeout=30) as response:
+        return json.loads(response.read().decode("utf-8"))
 
 
 def replace_section(document: str, start: str, end: str, replacement: str) -> str:
@@ -38,25 +90,50 @@ def replace_section(document: str, start: str, end: str, replacement: str) -> st
     )
 
 
-def fetch_public_events() -> list[dict]:
-    token = os.environ.get("GITHUB_TOKEN")
-    if not token:
-        raise RuntimeError("GITHUB_TOKEN is not available")
+def wrap_svg_text(value: str, width: int = 66, max_lines: int = 2) -> list[str]:
+    lines = textwrap.wrap(value, width=width, break_long_words=False, break_on_hyphens=False)
+    return lines[:max_lines] or [""]
 
-    request = Request(
-        f"https://api.github.com/users/{USERNAME}/events/public?per_page=100",
-        headers={
-            "Accept": "application/vnd.github+json",
-            "Authorization": f"Bearer {token}",
-            "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": "profile-readme-refresh",
-        },
+
+def generate_project_card(project: dict) -> None:
+    api_url = f"https://api.github.com/repos/{USERNAME}/{project['repo']}"
+    try:
+        metadata = github_get(api_url)
+        stars = int(metadata.get("stargazers_count") or 0)
+        forks = int(metadata.get("forks_count") or 0)
+        language = metadata.get("language") or "Source"
+    except (HTTPError, URLError, TimeoutError, ValueError, RuntimeError) as error:
+        print(f"Could not fetch metadata for {project['repo']}: {error}")
+        stars, forks, language = 0, 0, "Source"
+
+    title = escape(project["title"])
+    category = escape(project["category"])
+    language = escape(str(language))
+    summary_lines = wrap_svg_text(project["summary"])
+    summary_svg = "\n".join(
+        f'<text x="26" y="{91 + index * 19}" fill="#46545A" font-family="Arial, Helvetica, sans-serif" font-size="13">{escape(line)}</text>'
+        for index, line in enumerate(summary_lines)
     )
-    with urlopen(request, timeout=30) as response:
-        payload = json.loads(response.read().decode("utf-8"))
-    if not isinstance(payload, list):
-        raise ValueError("GitHub events endpoint returned an unexpected response")
-    return payload
+    stats = escape(f"{language}   ·   ★ {stars}   ·   forks {forks}")
+
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="480" height="166" viewBox="0 0 480 166" role="img" aria-label="{title} repository card">
+  <rect width="480" height="166" rx="13" fill="#F5F5F0" stroke="#D9DED8" stroke-width="1.2"/>
+  <path d="M13 1H13V165" stroke="#55776F" stroke-width="5" stroke-linecap="round"/>
+  <text x="26" y="29" fill="#55776F" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="1.3">{category}</text>
+  <text x="26" y="63" fill="#202A2E" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700">{title}</text>
+  {summary_svg}
+  <path d="M26 128H454" stroke="#D9DED8" stroke-width="1"/>
+  <text x="26" y="149" fill="#68756F" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">{stats}</text>
+</svg>
+"""
+    output = Path(project["path"])
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(svg, encoding="utf-8")
+
+
+def generate_project_cards() -> None:
+    for project in PROJECTS:
+        generate_project_card(project)
 
 
 def format_event(event: dict) -> str | None:
@@ -117,16 +194,14 @@ def format_event(event: dict) -> str | None:
     return None
 
 
-def main() -> None:
-    with open(README_PATH, "r", encoding="utf-8") as file:
-        readme = file.read()
-
-    today = datetime.now(timezone.utc).date()
-    note = ENGINEERING_NOTES[today.toordinal() % len(ENGINEERING_NOTES)]
-    readme = replace_section(readme, NOTE_START, NOTE_END, f"> “{note}”")
-
+def refresh_activity(readme: str) -> str:
     try:
-        events = fetch_public_events()
+        events = github_get(
+            f"https://api.github.com/users/{USERNAME}/events/public?per_page=100"
+        )
+        if not isinstance(events, list):
+            raise ValueError("GitHub events endpoint returned an unexpected response")
+
         activity_items = []
         seen = set()
         for event in events:
@@ -140,12 +215,23 @@ def main() -> None:
         activity = "\n".join(f"- {item}" for item in activity_items)
         if not activity:
             activity = "- No recent public activity to display yet."
-        readme = replace_section(readme, ACTIVITY_START, ACTIVITY_END, activity)
+        return replace_section(readme, ACTIVITY_START, ACTIVITY_END, activity)
     except (HTTPError, URLError, TimeoutError, ValueError, RuntimeError) as error:
         print(f"Could not refresh activity feed; keeping the previous entries: {error}")
+        return readme
 
-    with open(README_PATH, "w", encoding="utf-8") as file:
-        file.write(readme)
+
+def main() -> None:
+    readme_path = Path(README_PATH)
+    readme = readme_path.read_text(encoding="utf-8")
+
+    today = datetime.now(timezone.utc).date()
+    note = ENGINEERING_NOTES[today.toordinal() % len(ENGINEERING_NOTES)]
+    readme = replace_section(readme, NOTE_START, NOTE_END, f"> “{note}”")
+    readme = refresh_activity(readme)
+    readme_path.write_text(readme, encoding="utf-8")
+
+    generate_project_cards()
 
 
 if __name__ == "__main__":
