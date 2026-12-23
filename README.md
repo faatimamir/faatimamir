@@ -4,7 +4,7 @@
 
 I spend a lot of time on the part between a prompt and a useful answer: finding the right context, ranking it, deciding what the model should see, and building the backend around that workflow.
 
-[Portfolio](https://fatima-portfolio-gamma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/faatimamir/) · [Email](mailto:fatima.mir@gmail.com)
+[Portfolio](https://fatima-portfolio-gamma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/faatimamir/) · [GitHub](https://github.com/faatimamir)
 
 ---
 
