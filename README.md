@@ -1,6 +1,21 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/faatimamir/faatimamir/master/assets/profile-banner.svg" alt="Fatima Mir — AI Engineer" width="100%" />
-</p>
+```python
+fatima = {
+    "role": "AI Engineer",
+    "at": "FireFly Tech Solutions",
+    "builds": [
+        "retrieval and RAG systems",
+        "LLM-powered products",
+        "agent and tool workflows",
+        "Python / TypeScript backends",
+    ],
+    "currently_interested_in": [
+        "search quality",
+        "evaluation and observability",
+        "reliable tool use",
+    ],
+    "engineering_question": "Can we inspect why the system gave this answer?",
+}
+```
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=55776F&center=true&vCenter=true&width=760&height=45&lines=Building+retrieval-first+AI+systems;RAG+%C2%B7+hybrid+search+%C2%B7+reranking;Making+LLM+answers+traceable;Python+backends+%C2%B7+agentic+workflows">
@@ -28,30 +43,6 @@ I work on the part between a prompt and a useful answer: finding the right conte
 <!-- ENGINEERING_NOTE:END -->
 
 ---
-
-<details>
-<summary><b>A little introduction, in code</b></summary>
-
-```python
-fatima = {
-    "role": "AI Engineer",
-    "at": "FireFly Tech Solutions",
-    "builds": [
-        "retrieval and RAG systems",
-        "LLM-powered products",
-        "agent and tool workflows",
-        "Python / TypeScript backends",
-    ],
-    "currently_interested_in": [
-        "search quality",
-        "evaluation and observability",
-        "reliable tool use",
-    ],
-    "engineering_question": "Can we inspect why the system gave this answer?",
-}
-```
-
-</details>
 
 ## Selected work
 
