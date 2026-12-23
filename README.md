@@ -32,6 +32,14 @@ Currently at **FireFly Tech Solutions**, working on production AI products and d
 
 ## Selected work
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/faatimamir/faatimamir/master/assets/ai-attorney-architecture.svg" width="100%" alt="AI Attorney conceptual architecture: query routing, lexical and semantic retrieval, fusion and reranking, and grounded answers with citations" />
+
+<sub>AI Attorney — high-level retrieval and answer-generation flow</sub>
+
+</div>
+
 <table>
 <tr>
 <td width="50%" valign="top">
