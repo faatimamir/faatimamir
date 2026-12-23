@@ -1,16 +1,16 @@
-# Fatima Mir
-
 <p align="center">
   <img src="assets/profile-banner.svg" alt="Fatima Mir — AI Engineer" width="100%" />
 </p>
 
-**AI Engineer · Islamabad, Pakistan**
+<p align="center">
+  <a href="https://fatima-portfolio-gamma.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-55776F?style=flat-square&labelColor=202A2E" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/faatimamir/"><img src="https://img.shields.io/badge/LINKEDIN-55776F?style=flat-square&labelColor=202A2E" alt="LinkedIn" /></a>
+  <a href="https://github.com/faatimamir"><img src="https://img.shields.io/badge/GITHUB-55776F?style=flat-square&labelColor=202A2E" alt="GitHub" /></a>
+</p>
 
 I work on the part between a prompt and a useful answer: finding the right context, ranking it, deciding what the model should see, and building reliable backends around that workflow.
 
 > **Focus:** retrieval quality · answer traceability · reliable AI systems
-
-[Portfolio](https://fatima-portfolio-gamma.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/faatimamir/) · [GitHub](https://github.com/faatimamir)
 
 ---
 
