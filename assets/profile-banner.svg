@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Fatima Mir — AI Engineer</title>
+  <desc id="desc">A dark technical banner showing a pipeline from ingestion through retrieval and reranking to grounded AI output.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset=".55" stop-color="#111a31"/><stop offset="1" stop-color="#102e35"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#14b8a6" stop-opacity=".25"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity=".08" stroke-width="1"/></pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="1010" cy="160" r="250" fill="url(#glow)"/>
+  <circle cx="1030" cy="170" r="110" fill="#14b8a6" opacity=".08" filter="url(#shadow)"/>
+  <path d="M0 290C230 250 330 350 560 300S920 240 1200 290" fill="none" stroke="url(#accent)" stroke-opacity=".16" stroke-width="2"/>
+  <rect x="64" y="58" width="5" height="42" rx="3" fill="url(#accent)"/>
+  <text x="88" y="84" fill="#a5f3fc" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" letter-spacing="3">AI ENGINEER · PAKISTAN</text>
+  <text x="64" y="166" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="-2">FATIMA MIR</text>
+  <text x="66" y="209" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23">I build the systems behind useful AI.</text>
+  <text x="66" y="248" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15">RETRIEVAL  /  AGENTS  /  BACKEND  /  DEPLOYMENT</text>
+  <g transform="translate(645 98)">
+    <path d="M112 65H155M267 65H310M422 65H465" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round" stroke-opacity=".85"/>
+    <path d="m149 59 7 6-7 6M304 59l7 6-7 6M459 59l7 6-7 6" fill="none" stroke="#67e8f9" stroke-width="2"/>
+    <g>
+      <rect x="0" y="20" width="112" height="90" rx="13" fill="#17243a" stroke="#334155"/>
+      <circle cx="56" cy="46" r="10" fill="#67e8f9" opacity=".9"/>
+      <path d="M42 67h28M46 76h20" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+      <text x="56" y="96" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="12">INGEST</text>
+    </g>
+    <g>
+      <rect x="155" y="20" width="112" height="90" rx="13" fill="#17243a" stroke="#334155"/>
+      <circle cx="211" cy="47" r="13" fill="none" stroke="#a78bfa" stroke-width="3"/>
+      <path d="m220 57 9 9" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+      <text x="211" y="96" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="12">RETRIEVE</text>
+    </g>
+    <g>
+      <rect x="310" y="20" width="112" height="90" rx="13" fill="#17243a" stroke="#334155"/>
+      <path d="M350 42h32M350 52h24M350 62h16" stroke="#5eead4" stroke-width="4" stroke-linecap="round"/>
+      <text x="366" y="96" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="12">RERANK</text>
+    </g>
+    <g>
+      <rect x="465" y="20" width="112" height="90" rx="13" fill="#17243a" stroke="#334155"/>
+      <path d="M503 43h36v25h-36z" fill="none" stroke="#67e8f9" stroke-width="2.5" rx="5"/>
+      <path d="m510 56 6 6 15-15" fill="none" stroke="#67e8f9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="521" y="96" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace,monospace" font-size="12">GENERATE</text>
+    </g>
+    <text x="0" y="157" fill="#64748b" font-family="ui-monospace,monospace" font-size="12" letter-spacing="2">FROM RAW CONTEXT TO GROUNDED OUTPUT</text>
+    <circle cx="20" cy="191" r="3" fill="#67e8f9"/><text x="32" y="196" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="12">PYTHON</text>
+    <circle cx="142" cy="191" r="3" fill="#a78bfa"/><text x="154" y="196" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="12">LLM SYSTEMS</text>
+    <circle cx="302" cy="191" r="3" fill="#5eead4"/><text x="314" y="196" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="12">SEARCH</text>
+    <circle cx="421" cy="191" r="3" fill="#67e8f9"/><text x="433" y="196" fill="#94a3b8" font-family="ui-monospace,monospace" font-size="12">APIs</text>
+  </g>
+  <text x="64" y="322" fill="#64748b" font-family="ui-monospace,monospace" font-size="12">FATIMAMIR.DEV</text>
+  <text x="1136" y="322" text-anchor="end" fill="#64748b" font-family="ui-monospace,monospace" font-size="12">BUILD · TEST · SHIP</text>
+</svg>
