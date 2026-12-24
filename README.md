@@ -14,7 +14,7 @@ fatima = {
         "LLM-powered products",
         "agent and tool workflows",
         "Python / TypeScript backends",
-        "automation tools and workflow integrations",
+        "document processing and upload-validation tools",
     ],
     "currently_interested_in": [
         "search quality",
@@ -40,7 +40,7 @@ fatima = {
   <img src="https://komarev.com/ghpvc/?username=faatimamir&style=flat-square&color=55776F&label=profile%20views" alt="Profile views" />
 </p>
 
-I work on the part between a prompt and a useful answer: finding the right context, ranking it, deciding what the model should see, and building reliable backends around that workflow.
+I work on the part between a prompt and a useful answer: finding the right context, ranking it, deciding what the model should see, and building reliable backends around that workflow. I also build Python tooling for document processing, conversion, and safer file uploads.
 
 > **Focus:** retrieval quality · answer traceability · reliable AI systems
 
@@ -73,11 +73,22 @@ Workflow includes intent-based routing, hybrid (lexical + semantic) retrieval, r
 Product work around crawling sites, examining pages, and presenting audit findings. Included here as shipped product work rather than an open-source codebase.
 
 ### 03 — Elastic Lens
-**Open source** · FastAPI + Elasticsearch · [Repository](https://github.com/faatimamir/elasticsearch_visualizer)
+**Open source** · Python · FastAPI · Elasticsearch · [Repository](https://github.com/faatimamir/elastic-lens) · [PyPI](https://pypi.org/project/elastic-lens/)
 
-A FastAPI-backed browser tool for exploring Elasticsearch: discover indices and mappings, search and paginate documents, and manage JSON records through a typed API. System indices are hidden by default.
+A reusable dashboard and Python tool for inspecting Elasticsearch clusters. Explore cluster health, indices, mappings, documents, and index-level diagnostics through a browser-based interface.
 
-### 04 — MCP server & client
+### 04 — FileOps
+**Open source** · Python · Document processing · [Repository](https://github.com/faatimamir/FileOps) · [PyPI](https://pypi.org/project/fileops/)
+
+A unified Python toolkit for detecting, reading, extracting, validating, transforming, and exporting files. It includes PDF, Word, PowerPoint, spreadsheet, and structured-data workflows, plus upload inspection, file-integrity checks, streaming helpers, and conversion pipelines. Supported parser dependencies are installed with the package.
+
+```bash
+pip install fileops
+```
+
+Includes runnable Google Colab cookbooks for getting started, spreadsheets, documents, conversion, and upload validation.
+
+### 05 — MCP server & client
 **TypeScript** · Model Context Protocol · [Repository](https://github.com/faatimamir/mcp-server-and-client)
 
 Hands-on MCP server and client using the official TypeScript SDK — exploring how tools are exposed and consumed, with Zod schemas and AI SDK / Gemini integration.
@@ -87,12 +98,15 @@ Hands-on MCP server and client using the official TypeScript SDK — exploring h
 ## Selected repositories
 
 <p align="center">
-  <a href="https://github.com/faatimamir/elasticsearch_visualizer"><img src="./profile/pin-elastic-lens.svg" width="48%" alt="Elastic Lens repository card" /></a>
+  <a href="https://github.com/faatimamir/elastic-lens"><img src="./profile/pin-elastic-lens.svg" width="48%" alt="Elastic Lens repository card" /></a>
+  <a href="https://github.com/faatimamir/FileOps"><img src="./profile/pin-fileops.svg" width="48%" alt="FileOps repository card" /></a>
+</p>
+<p align="center">
   <a href="https://github.com/faatimamir/mcp-server-and-client"><img src="./profile/pin-mcp.svg" width="48%" alt="MCP server and client repository card" /></a>
+  <a href="https://github.com/faatimamir/ASL_detection"><img src="./profile/pin-sign-language.svg" width="48%" alt="Sign language recognition repository card" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/faatimamir/RAG-implemenation-upload-pdf-doc-txt-files"><img src="./profile/pin-rag.svg" width="48%" alt="RAG implementation repository card" /></a>
-  <a href="https://github.com/faatimamir/ASL_detection"><img src="./profile/pin-sign-language.svg" width="48%" alt="Sign language recognition repository card" /></a>
 </p>
 
 ---
@@ -119,6 +133,9 @@ Elasticsearch · BM25 · FAISS · Pinecone · Chroma · hybrid retrieval · rera
 
 **Backend / infrastructure**  
 FastAPI · Flask · Node.js · TypeScript · PostgreSQL · MySQL · Redis · Celery · Docker
+
+**Documents / data tooling**  
+PDF · DOCX · PPTX · XLSX · CSV · JSON · YAML · Parquet · file validation · conversion pipelines
 
 **ML / computer vision**  
 PyTorch · TensorFlow · scikit-learn · OpenCV · MediaPipe · Hugging Face
@@ -159,5 +176,5 @@ Those questions tend to shape how I build.
 
 ---
 
-**Have an interesting AI, retrieval, or backend problem?**  
+**Have an interesting AI, retrieval, document-processing, or backend problem?**  
 [See my portfolio](https://fatima-portfolio-gamma.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/faatimamir/)
