@@ -47,7 +47,7 @@ I work on the part between a prompt and a useful answer: finding the right conte
 ## Engineering note of the day
 
 <!-- ENGINEERING_NOTE:START -->
-> “Measure where the system fails, not only how often it succeeds.”
+> “When a tool fails, the next step should be deliberate.”
 <!-- ENGINEERING_NOTE:END -->
 
 ---
@@ -155,12 +155,12 @@ PyTorch · TensorFlow · scikit-learn · OpenCV · MediaPipe · Hugging Face
 ### Recent activity
 
 <!--START_SECTION:activity-->
-- Commented on [#61](https://github.com/Vedantgitbot/booth/issues/61) in [Vedantgitbot/booth](https://github.com/Vedantgitbot/booth)
-- Pushed 1 commit to [faatimamir/pydantic](https://github.com/faatimamir/pydantic)
-- Pushed 1 commit to [faatimamir/elasticsearch](https://github.com/faatimamir/elasticsearch)
-- Commented on [#27](https://github.com/Richicinschi/awesome-agent-workflows/issues/27) in [Richicinschi/awesome-agent-workflows](https://github.com/Richicinschi/awesome-agent-workflows)
+- Pushed 1 commit to [faatimamir/elastic-lens](https://github.com/faatimamir/elastic-lens)
+- Pushed 1 commit to [faatimamir/faatimamir](https://github.com/faatimamir/faatimamir)
+- Commented on [#687](https://github.com/openai/tiktoken/issues/687) in [openai/tiktoken](https://github.com/openai/tiktoken)
+- Pushed 1 commit to [faatimamir/booth](https://github.com/faatimamir/booth)
+- Pushed 1 commit to [faatimamir/FileOps](https://github.com/faatimamir/FileOps)
 - Commented on [#145](https://github.com/aieng-abdullah/production-rag-assistant/issues/145) in [aieng-abdullah/production-rag-assistant](https://github.com/aieng-abdullah/production-rag-assistant)
-- Commented on [#316](https://github.com/complydoc/complydoc/issues/316) in [complydoc/complydoc](https://github.com/complydoc/complydoc)
 <!--END_SECTION:activity-->
 
 ---
