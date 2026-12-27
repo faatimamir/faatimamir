@@ -47,7 +47,7 @@ I work on the part between a prompt and a useful answer: finding the right conte
 ## Engineering note of the day
 
 <!-- ENGINEERING_NOTE:START -->
-> “Production AI needs visible failure paths.”
+> “The answer should carry a path back to its evidence.”
 <!-- ENGINEERING_NOTE:END -->
 
 ---
