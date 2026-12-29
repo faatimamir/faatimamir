@@ -47,7 +47,7 @@ I work on the part between a prompt and a useful answer: finding the right conte
 ## Engineering note of the day
 
 <!-- ENGINEERING_NOTE:START -->
-> “Retrieval quality is part of answer quality.”
+> “A model call is one step in a workflow, not the workflow.”
 <!-- ENGINEERING_NOTE:END -->
 
 ---
@@ -155,11 +155,12 @@ PyTorch · TensorFlow · scikit-learn · OpenCV · MediaPipe · Hugging Face
 ### Recent activity
 
 <!--START_SECTION:activity-->
+- Commented on [#118](https://github.com/Vedantgitbot/booth/issues/118) in [Vedantgitbot/booth](https://github.com/Vedantgitbot/booth)
+- Commented on [#27](https://github.com/Richicinschi/awesome-agent-workflows/issues/27) in [Richicinschi/awesome-agent-workflows](https://github.com/Richicinschi/awesome-agent-workflows)
 - Pushed 1 commit to [faatimamir/FileOps](https://github.com/faatimamir/FileOps)
 - Pushed 1 commit to [faatimamir/faatimamir](https://github.com/faatimamir/faatimamir)
 - Pushed 1 commit to [faatimamir/elastic-lens](https://github.com/faatimamir/elastic-lens)
 - Pushed 1 commit to [faatimamir/production-rag-assistant](https://github.com/faatimamir/production-rag-assistant)
-- Pushed 1 commit to [faatimamir/booth](https://github.com/faatimamir/booth)
 <!--END_SECTION:activity-->
 
 ---
