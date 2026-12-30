@@ -47,7 +47,7 @@ I work on the part between a prompt and a useful answer: finding the right conte
 ## Engineering note of the day
 
 <!-- ENGINEERING_NOTE:START -->
-> “A model call is one step in a workflow, not the workflow.”
+> “Measure where the system fails, not only how often it succeeds.”
 <!-- ENGINEERING_NOTE:END -->
 
 ---
@@ -155,12 +155,12 @@ PyTorch · TensorFlow · scikit-learn · OpenCV · MediaPipe · Hugging Face
 ### Recent activity
 
 <!--START_SECTION:activity-->
+- Pushed 1 commit to [faatimamir/SentinelX](https://github.com/faatimamir/SentinelX)
+- Pushed 1 commit to [faatimamir/MurderLine](https://github.com/faatimamir/MurderLine)
+- Published [v0.1.1](https://github.com/faatimamir/FileOps/releases/tag/v0.1.1) in [faatimamir/FileOps](https://github.com/faatimamir/FileOps)
+- Pushed 1 commit to [faatimamir/booth](https://github.com/faatimamir/booth)
+- Pushed 1 commit to [faatimamir/awesome-agent-workflows](https://github.com/faatimamir/awesome-agent-workflows)
 - Commented on [#118](https://github.com/Vedantgitbot/booth/issues/118) in [Vedantgitbot/booth](https://github.com/Vedantgitbot/booth)
-- Commented on [#27](https://github.com/Richicinschi/awesome-agent-workflows/issues/27) in [Richicinschi/awesome-agent-workflows](https://github.com/Richicinschi/awesome-agent-workflows)
-- Pushed 1 commit to [faatimamir/FileOps](https://github.com/faatimamir/FileOps)
-- Pushed 1 commit to [faatimamir/faatimamir](https://github.com/faatimamir/faatimamir)
-- Pushed 1 commit to [faatimamir/elastic-lens](https://github.com/faatimamir/elastic-lens)
-- Pushed 1 commit to [faatimamir/production-rag-assistant](https://github.com/faatimamir/production-rag-assistant)
 <!--END_SECTION:activity-->
 
 ---
