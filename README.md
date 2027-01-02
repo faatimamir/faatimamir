@@ -47,7 +47,7 @@ I work on the part between a prompt and a useful answer: finding the right conte
 ## Engineering note of the day
 
 <!-- ENGINEERING_NOTE:START -->
-> “Good context changes the answer; irrelevant context only makes it longer.”
+> “Production AI needs visible failure paths.”
 <!-- ENGINEERING_NOTE:END -->
 
 ---
@@ -155,12 +155,12 @@ PyTorch · TensorFlow · scikit-learn · OpenCV · MediaPipe · Hugging Face
 ### Recent activity
 
 <!--START_SECTION:activity-->
-- Pushed 1 commit to [faatimamir/elastic-lens](https://github.com/faatimamir/elastic-lens)
 - Pushed 1 commit to [faatimamir/saasquatchleads](https://github.com/faatimamir/saasquatchleads)
-- Pushed 1 commit to [faatimamir/SentinelX](https://github.com/faatimamir/SentinelX)
-- Pushed 1 commit to [faatimamir/SpendWiseAI-expense-tracker-](https://github.com/faatimamir/SpendWiseAI-expense-tracker-)
 - Pushed 1 commit to [faatimamir/sitescanpro](https://github.com/faatimamir/sitescanpro)
+- Pushed 1 commit to [faatimamir/SentinelX](https://github.com/faatimamir/SentinelX)
 - Pushed 1 commit to [faatimamir/ripple](https://github.com/faatimamir/ripple)
+- Pushed 1 commit to [faatimamir/FileOps](https://github.com/faatimamir/FileOps)
+- Pushed 1 commit to [faatimamir/elastic-lens](https://github.com/faatimamir/elastic-lens)
 <!--END_SECTION:activity-->
 
 ---
